@@ -21,7 +21,7 @@ const content = {
       "Dubaj, Spojené arabské emiráty"
     ],
     "goalLabel": "Cíl projektu",
-    "goal": "Cílem bylo rozšířit prodej technologií SOLBIEN na zahraničních trzích a navázat spolupráci s novými obchodními partnery.",
+    "goal": "Cílem projektu byla účast společnosti SOLBIEN a.s. na mezinárodních veletrzích zaměřených na životní prostředí, technologie odpadového hospodářství, recyklaci a udržitelnost. SOLBIEN zde představila své technologie s cílem rozvíjet zahraniční prodej a navázat nové obchodní kontakty.",
     "resultLabel": "Výsledky",
     "result": "V Mnichově získala společnost SOLBIEN nové obchodní kontakty a obdržela žádosti o cenové nabídky a technické informace. V Dubaji jednala s potenciálními partnery o zpracování potravinového a zeleného odpadu a dohodla se na pokračování jednání."
   },
@@ -39,7 +39,7 @@ const content = {
       "Dubai, United Arab Emirates"
     ],
     "goalLabel": "Project objective",
-    "goal": "The project aimed to expand international sales of SOLBIEN technologies and establish new business partnerships.",
+    "goal": "The aim of the project was for SOLBIEN a.s. to take part in international trade fairs focused on the environment, waste management technologies, recycling and sustainability. SOLBIEN presented its technologies to develop international sales and establish new business contacts.",
     "resultLabel": "Results",
     "result": "In Munich, SOLBIEN made new business contacts and received requests for quotations and technical information. In Dubai, the company discussed food and green waste treatment with potential partners and agreed to continue talks."
   }
