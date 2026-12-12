@@ -11,7 +11,7 @@ import Image from "next/image"
 import { useLanguage } from "@/contexts/language-context"
 
 export default function AboutPage() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -141,6 +141,16 @@ export default function AboutPage() {
                 </div>
               </FadeIn>
             </div>
+          </div>
+        </section>
+
+        <section className="px-4 py-12 md:px-6">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="mb-4 text-2xl font-bold">{t("eu.projects")}</h2>
+            <p className="mb-3">{t("eu.about")}</p>
+            <Link href={`/eu-projects?lang=${language.toLowerCase()}`} className="font-medium text-green-700 underline underline-offset-4">
+              {t("eu.detail")}
+            </Link>
           </div>
         </section>
 
