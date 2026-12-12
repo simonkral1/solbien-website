@@ -208,11 +208,11 @@ EN: {
     "cta.button": "Contact Us Today",
 
     // Footer
-    "footer.description":
-      "Solutions for Bio Energy. Transforming waste into ecological solutions for a cleaner planet.",
+    "footer.country": "Czech Republic, European Union",
+    "footer.sales": "Sales contact",
     "footer.quicklinks": "Quick Links",
     "footer.contactus": "Contact Us",
-    "footer.copyright": "© 2024 Solbien. All rights reserved.",
+    "footer.copyright": "All rights reserved.",
 
     // Back to home
     "back.home": "Back to Home",
@@ -572,10 +572,11 @@ CS: {
     "cta.button": "Kontaktujte nás ještě dnes",
 
     // Footer
-    "footer.description": "Řešení pro bio energii. Přeměňujeme odpad na ekologická řešení pro čistší planetu.",
+    "footer.country": "Česká republika, Evropská unie",
+    "footer.sales": "Obchodní kontakt",
     "footer.quicklinks": "Rychlé odkazy",
     "footer.contactus": "Kontaktujte nás",
-    "footer.copyright": "© 2024 Solbien. Všechna práva vyhrazena.",
+    "footer.copyright": "Všechna práva vyhrazena.",
 
     // Back to home
     "back.home": "Zpět na úvodní stránku",
