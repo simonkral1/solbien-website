@@ -6,7 +6,7 @@ import { Phone, Mail, MapPin } from "lucide-react"
 import { useLanguage } from "@/contexts/language-context"
 
 export default function Footer() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
 
   return (
     <footer className="bg-green-900 text-white">
@@ -44,6 +44,11 @@ export default function Footer() {
               <li>
                 <Link href="/about" className="text-white/80 hover:text-white transition-colors">
                   {t("about")}
+                </Link>
+              </li>
+              <li>
+                <Link href={`/eu-projects?lang=${language.toLowerCase()}`} className="text-white/80 hover:text-white transition-colors">
+                  {t("eu.projects")}
                 </Link>
               </li>
             </ul>

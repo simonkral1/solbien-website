@@ -2,9 +2,10 @@
 
 import { createContext, useContext, useState, useEffect, type ReactNode } from "react"
 
-type Language = "EN" | "CS"
+export type Language = "EN" | "CS"
 
 interface LanguageContextType {
+  mounted: boolean
   language: Language
   setLanguage: (language: Language) => void
   t: (key: string) => string
@@ -41,7 +42,7 @@ export function LanguageProvider({ children }: LanguageProviderProps) {
     return translations[language][key] || translations["EN"][key] || key
   }
 
-  return <LanguageContext.Provider value={{ language, setLanguage, t }}>{children}</LanguageContext.Provider>
+  return <LanguageContext.Provider value={{ mounted, language, setLanguage, t }}>{children}</LanguageContext.Provider>
 }
 
 export const useLanguage = (): LanguageContextType => {
@@ -52,9 +53,34 @@ export const useLanguage = (): LanguageContextType => {
   return context
 }
 
+// Render the requested language immediately, including navigation, on shareable project links.
+export function PageLanguageProvider({ requested, onSelect, children }: {
+  requested?: Language
+  onSelect: (language: Language) => void
+  children: ReactNode
+}) {
+  const site = useLanguage()
+  const { mounted, setLanguage } = site
+  useEffect(() => {
+    if (mounted && requested) setLanguage(requested)
+  }, [mounted, requested, setLanguage])
+
+  const language = requested ?? site.language
+  const t = (key: string) => translations[language][key] || translations.EN[key] || key
+  return (
+    <LanguageContext.Provider value={{ mounted, language, setLanguage: onSelect, t }}>
+      {children}
+    </LanguageContext.Provider>
+  )
+}
+
 // Translations object
 const translations: Record<Language, Record<string, string>> = {
 EN: {
+    "eu.projects": "EU-funded projects",
+    "eu.about": "With support from the European Union, SOLBIEN a.s. presented its EWA, BIOCON, BIOS and BEWABOX technologies at IFAT 2026 in Munich and WETEX 2026 in Dubai.",
+    "eu.detail": "Marketing SOLBIEN a.s. – project objective and results",
+
     // Header
     phone: "+420 605 902 903",
     email: "info@solbien.com",
@@ -415,6 +441,10 @@ EN: {
     "bewabox.description": "BEWABOX is an enclosed reinforced-concrete tunnel fermenter for aerobic fermentation and biological stabilization of MSW fines, biowaste, sewage sludge and other biodegradable waste streams.",
   },
 CS: {
+    "eu.projects": "Projekty podpořené EU",
+    "eu.about": "S podporou Evropské unie představila společnost SOLBIEN a.s. technologie EWA, BIOCON, BIOS a BEWABOX na veletrzích IFAT 2026 v Mnichově a WETEX 2026 v Dubaji.",
+    "eu.detail": "Marketing SOLBIEN a.s. – cíl a výsledky projektu",
+
     // Header
     phone: "+420 605 902 903",
     email: "info@solbien.com",
