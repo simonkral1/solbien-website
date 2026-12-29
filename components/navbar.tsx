@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useState, useEffect, useRef } from "react"
 import Link from "next/link"
 import Image from "next/image"
 import { Menu, X } from "lucide-react"
@@ -8,9 +8,10 @@ import { useLanguage } from "@/contexts/language-context"
 import LanguageSwitcher from "./language-switcher"
 
 export default function Navbar() {
+  const toggleRef = useRef<HTMLButtonElement>(null)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,12 +42,15 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-6">
+          <nav className="hidden lg:flex items-center space-x-5">
             <Link href="/products" className="text-sm font-medium hover:text-green-600 transition-colors">
               {t("products")}
             </Link>
             <Link href="/solutions" className="text-sm font-medium hover:text-green-600 transition-colors">
               {t("solutions")}
+            </Link>
+            <Link href="/research" className="text-sm font-medium hover:text-green-600 transition-colors">
+              {language === "CS" ? "Výzkum a vývoj" : "Research and development"}
             </Link>
             <Link href="/about" className="text-sm font-medium hover:text-green-600 transition-colors">
               {t("about")}
@@ -59,7 +63,9 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden flex items-center text-gray-700"
+            ref={toggleRef}
+            aria-expanded={isMenuOpen}
+            className="lg:hidden flex h-11 w-11 items-center justify-center text-gray-700"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -70,7 +76,7 @@ export default function Navbar() {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="md:hidden bg-white border-t">
+        <div className="lg:hidden bg-white border-t">
           <div className="container mx-auto px-4 py-4 space-y-3">
             <Link
               href="/products"
@@ -87,6 +93,13 @@ export default function Navbar() {
               {t("solutions")}
             </Link>
             <Link
+              href="/research"
+              className="block text-sm font-medium hover:text-green-600 transition-colors"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              {language === "CS" ? "Výzkum a vývoj" : "Research and development"}
+            </Link>
+            <Link
               href="/about"
               className="block text-sm font-medium hover:text-green-600 transition-colors"
               onClick={() => setIsMenuOpen(false)}
@@ -100,8 +113,11 @@ export default function Navbar() {
             >
               {t("contacts")}
             </Link>
-            <div className="pt-2">
-              <LanguageSwitcher />
+            <div className="flex gap-2 pt-2">
+              <LanguageSwitcher onSelect={() => {
+                setIsMenuOpen(false)
+                toggleRef.current?.focus({ preventScroll: true })
+              }} />
             </div>
           </div>
         </div>

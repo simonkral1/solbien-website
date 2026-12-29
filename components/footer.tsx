@@ -12,6 +12,7 @@ export default function Footer() {
   const links = [
     { href: "/products", label: t("products") },
     { href: "/solutions", label: t("solutions") },
+    { href: "/research", label: language === "CS" ? "Výzkum a vývoj" : "Research and development" },
     { href: "/about", label: t("about") },
     { href: `/eu-projects?lang=${language.toLowerCase()}`, label: t("eu.projects") },
   ]

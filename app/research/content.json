@@ -1,0 +1,318 @@
+{
+  "CS": {
+    "title": "Výzkum a vývoj",
+    "intro": "V SOLBIENu vyvíjíme zařízení pro zpracování biomasy a rotorové systémy pro letectví. V článcích popisujeme, co jsme zjistili při zkouškách prototypů a jak jsme výsledky využili při dalším vývoji.",
+    "tag": "Výsledky výzkumu a zkoušek prototypů",
+    "back": "Všechny příspěvky",
+    "more": "Číst článek",
+    "ask": "Odborná spolupráce",
+    "contact": "Uvítáme odbornou diskusi a spolupráci s výzkumnými organizacemi, vysokými školami i průmyslovými partnery.",
+    "articles": [
+      {
+        "slug": "bios",
+        "name": "BIOS",
+        "area": "Aerobní fermentace",
+        "title": "Vývoj a ověření principu gravitačního posuvu biomasy při aerobní fermentaci",
+        "lead": "Jedním z hlavních výzkumných úkolů při vývoji technologie BIOS bylo ověření možnosti využití gravitačních sil pro řízený posuv biomasy fermentorem. Výzkum jsme zaměřili na vzájemné působení fyzikálních vlastností zpracovávaného materiálu, konstrukčního uspořádání zařízení a podmínek aerobní fermentace.",
+        "sections": [
+          [
+            "Výzkum vlastností zpracovávaného materiálu",
+            "Biologicky rozložitelné materiály se vyznačují značnou variabilitou fyzikálních a mechanických vlastností, které významně ovlivňují jejich zpracovatelnost i chování uvnitř fermentoru.\nPři vývoji technologie BIOS jsme se zabývali zejména vlivem vlhkosti, struktury, velikosti jednotlivých částic, objemové hmotnosti a soudržnosti zpracovávaného materiálu na jeho schopnost gravitačního posuvu.\nCílem bylo zjistit, za jakých podmínek lze zajistit spolehlivý pohyb biomasy při současném zachování vhodných podmínek pro průběh aerobní fermentace."
+          ],
+          [
+            "Experimentální ověření principu gravitačního posuvu",
+            "V průběhu vývoje jsme na prototypu zařízení testovali chování zpracovávaného materiálu při plnění fermentoru, v průběhu fermentace a při postupném vyskladňování.\nZjistili jsme, že schopnost biomasy gravitačně se posouvat významně ovlivňuje kombinace jejích fyzikálních vlastností a geometrie vnitřních konstrukčních prvků fermentoru.\nNapříklad u materiálů s nadměrnou vlhkostí docházelo ke zvýšenému ulpívání biomasy na podpůrné konstrukci, což znesnadňovalo její následný gravitační posuv.\nZískané poznatky jsme využili při postupných úpravách konstrukčního řešení prototypu a při stanovení požadavků na přípravu vstupního materiálu."
+          ],
+          [
+            "Využití výsledků výzkumu při konstrukčním vývoji",
+            "Výsledky experimentálních zkoušek potvrdily možnost využití gravitačního principu pro posuv biomasy v aerobním fermentoru.\nVýznamným přínosem tohoto řešení je možnost omezení potřeby mechanických prostředků pro přesun materiálu uvnitř fermentoru, a tím vytvoření předpokladů pro snížení energetické náročnosti, mechanické složitosti zařízení a nároků na jeho údržbu.\nPodpůrná konstrukce pro řízený gravitační posuv materiálu je předmětem evropského patentu EP 4240677 B1, uděleného v listopadu 2024."
+          ],
+          [
+            "Navazující vývoj kapacitní řady BIOS",
+            "Na základě výsledků výzkumu a experimentálního ověření technologického principu jsme v letech 2023–2025 pokračovali v konstrukčním vývoji jednotlivých kapacitních variant zařízení.\nVývoj zahrnoval převozitelnou variantu o objemu 15 m³ a zařízení o objemech 30, 60 a 80 m³ určená pro realizaci přímo v místě provozu.\nPři zachování základního technologického principu jsme jednotlivým kapacitám přizpůsobovali zejména konstrukční uspořádání fermentoru, systémy naskladňování a vyskladňování biomasy a související pohonné mechanismy."
+          ]
+        ],
+        "result": "Experimentálním ověřením gravitačního posuvu biomasy jsme získali poznatky o vzájemných souvislostech mezi vlastnostmi zpracovávaného materiálu a konstrukčním řešením fermentoru. Tyto poznatky vytvořily základ pro další vývoj technologie BIOS a její přizpůsobení různým provozním a kapacitním požadavkům.",
+        "links": [
+          [
+            "Evropský patent EP 4240677 B1",
+            "https://patents.google.com/patent/EP4240677B1/en"
+          ]
+        ],
+        "funding": "",
+        "short": "Gravitační posuv biomasy",
+        "summary": "Jak vlastnosti směsi a konstrukce fermentoru ovlivňují pohyb biomasy po odebrání části vsázky.",
+        "after": "",
+        "period": "2020–2025",
+        "pdf": "SOLBIEN_BIOS_CS.pdf"
+      },
+      {
+        "slug": "biocon",
+        "name": "BIOCON",
+        "area": "Ostrovní provoz",
+        "title": "Vývoj kontejnerového fermentoru BIOCON a systému jeho energeticky autonomního provozu",
+        "lead": "Výzkum a vývoj technologie BIOCON jsme zaměřili na vytvoření mobilního zařízení pro hygienizaci a aerobní fermentaci biologicky rozložitelných odpadů s možností jejich zpracování přímo v místě vzniku. Na vývoj vlastního fermentoru následně navázal výzkum a experimentální ověření možností jeho energeticky nezávislého provozu s využitím obnovitelných zdrojů energie.",
+        "sections": [
+          [
+            "Vývoj a experimentální ověření kontejnerového fermentoru",
+            "V roce 2022 jsme zahájili vývoj a testování prvního prototypu kontejnerového fermentoru BIOCON, který jsme financovali z vlastních prostředků.\nJedním z hlavních výzkumných úkolů bylo nalezení vhodného způsobu provzdušňování zpracovávané biomasy s ohledem na její fyzikální vlastnosti, proměnlivou strukturu a požadavky mikrobiálních procesů probíhajících při aerobní fermentaci.\nPři konstrukčním vývoji jsme se zabývali zejména způsobem distribuce vzduchu uvnitř fermentoru, uspořádáním jeho vnitřních konstrukčních prvků a možnostmi regulace přívodu vzduchu v závislosti na průběhu fermentačního procesu."
+          ],
+          [
+            "Vývoj patentovaného systému provzdušňování biomasy",
+            "Výsledkem vývoje bylo konstrukční řešení využívající podpůrné prvky pro vytvoření prostoru umožňujícího rozvod vzduchu pod vrstvou zpracovávané biomasy.\nPrincip spočívá ve využití schopnosti materiálu vytvářet mezi vhodně uspořádanými konstrukčními prvky přirozené klenby. Takto vzniklé prostory umožňují distribuci vzduchu podél dna fermentoru a jeho následný průchod zpracovávaným materiálem.\nZískané poznatky jsme využili při konstrukčním řešení fermentoru a dalším vývoji systému provzdušňování.\nTechnické řešení bylo v roce 2023 přihlášeno k patentové ochraně a v říjnu 2024 byl udělen český patent CZ 310200 B6 s názvem „Zařízení pro provzdušňování biomasy“."
+          ],
+          [
+            "Provozní ověření ve spolupráci se společností RESPONO",
+            "V roce 2023 si první prototyp fermentoru BIOCON pronajala společnost RESPONO, a.s., která jej následně využívala ve svém provozu.\nProvozní zkušenosti jsme průběžně vyhodnocovali a prostřednictvím technických konzultací s pracovníky provozovatele jsme získávali zpětnou vazbu pro další konstrukční a technologický vývoj zařízení.\nSoučástí spolupráce bylo také předávání poznatků získaných během vývoje a testování fermentoru, zejména ve vztahu k jeho provozu a zpracování biologicky rozložitelných materiálů.\nJedním z významných podnětů pro další vývoj byla možnost využití fermentoru v lokalitách bez dostupné elektrické přípojky."
+          ],
+          [
+            "Vývoj energeticky autonomního fermentoru",
+            "Na základě získaných zkušeností jsme zahájili další etapu vývoje, jejímž cílem bylo vytvoření energeticky autonomního kontejnerového fermentoru schopného provozu v ostrovním režimu.\nHlavním výzkumným úkolem bylo nalezení způsobu, jak sladit proměnlivou dostupnost energie z obnovitelných zdrojů s požadavky biologického procesu, jehož průběh vyžaduje zajištění vhodných podmínek i v období omezené výroby elektrické energie.\nV rámci vývoje druhého prototypu jsme se zaměřili zejména na\n- využití fotovoltaických panelů a větrné turbíny pro výrobu elektrické energie,\n- akumulaci elektrické energie v bateriovém úložišti,\n- řízení energetických toků a spotřeby jednotlivých technologických zařízení,\n- optimalizaci provzdušňování s ohledem na průběh fermentace a dostupnost energie,\n- dálkové monitorování a řízení fermentoru."
+          ],
+          [
+            "Experimentální ověření ostrovního provozu",
+            "Na druhém prototypu fermentoru BIOCON jsme experimentálně ověřili funkčnost navrženého energetického a řídicího systému včetně možnosti provozu bez připojení k elektrické distribuční síti.\nSoučástí vývoje a praktických zkoušek bylo rovněž konstrukční začlenění větrné turbíny a ověření její funkčnosti jako doplňkového zdroje elektrické energie.\nZískané výsledky potvrdily význam místních klimatických podmínek pro volbu vhodné kombinace obnovitelných zdrojů. Při posuzování využitelnosti větrné energie se jako významné faktory ukázaly zejména požadovaný výkon, konstrukční rozměry turbíny a dostupnost větrné energie v místě instalace.\nPro současnou provozní konfiguraci jsme na základě získaných poznatků zvolili fotovoltaický systém v kombinaci s bateriovým úložištěm a řízením spotřeby elektrické energie podle aktuálních potřeb fermentačního procesu."
+          ],
+          [
+            "Řízení energetické bilance a dálkový provoz",
+            "Významnou součástí vývoje bylo řešení vzájemné závislosti mezi výrobou elektrické energie, její akumulací a technologickými požadavky fermentace.\nPři návrhu systému jsme se zabývali hospodařením s akumulovanou energií tak, aby bylo možné zachovat potřebné podmínky pro průběh fermentace i v obdobích s nedostatečnou intenzitou slunečního záření.\nOvěřili jsme rovněž možnost dálkového sledování a řízení zařízení prostřednictvím počítače a mobilního telefonu.\nZískané poznatky umožňují přizpůsobovat energetickou konfiguraci fermentoru konkrétním provozním a klimatickým podmínkám s cílem dosažení celoročního ostrovního provozu."
+          ]
+        ],
+        "result": "Výsledkem obou vývojových etap je technologie umožňující decentralizované zpracování biologicky rozložitelných odpadů s využitím patentovaného principu provzdušňování biomasy a experimentálně ověřeného systému energeticky autonomního provozu.",
+        "links": [
+          [
+            "Český patent CZ 310200 B6 – Zařízení pro provzdušňování biomasy",
+            "https://patents.google.com/patent/CZ310200B6/en"
+          ],
+          [
+            "Projekt s podporou OP Spravedlivá transformace · veřejný popis a výsledky",
+            "https://opst.cz/projekt-galerie/inovace-kontejneroveho-fermentoru-bikon-vyvoj-ostrovniho-a-ridiciho-systemu/"
+          ]
+        ],
+        "funding": "Navazující etapu vývoje ostrovního napájení a řídicího systému kontejnerového fermentoru BIOCON finančně podpořila Evropská unie prostřednictvím Operačního programu Spravedlivá transformace v rámci projektu Vouchery pro podnikatele v Moravskoslezském kraji.",
+        "short": "Fermentor pro ostrovní provoz",
+        "summary": "Od provozních zkušeností u společnosti RESPONO k ověření napájení a řízení fermentoru bez elektrické přípojky.",
+        "after": "Propojení technologie aerobní fermentace, obnovitelných zdrojů energie, bateriové akumulace a dálkového řízení rozšiřuje možnosti využití fermentoru zejména v lokalitách s omezenou energetickou infrastrukturou a vytváří předpoklady pro další rozvoj místního zpracování biologicky rozložitelných odpadů.",
+        "period": "2022–2025",
+        "pdf": "SOLBIEN_BIOCON_CS.pdf"
+      },
+      {
+        "slug": "vtol",
+        "name": "VTOL",
+        "area": "Letecké technologie",
+        "title": "Výzkum a experimentální vývoj rotorového systému pro letadla s kolmým vzletem a přistáním",
+        "lead": "Předmětem našeho výzkumu je vývoj nové koncepce rotorového systému pro letadla s kolmým vzletem a přistáním (VTOL – Vertical Take-Off and Landing). Cílem je rozšířit možnosti využití rotorových letadel a hledat konstrukční řešení umožňující efektivní provoz v různých režimech letu.",
+        "sections": [
+          [
+            "Výzkum a vývoj rotorového systému",
+            "Od roku 2021 se zabýváme vlastním výzkumem a experimentálním vývojem rotorového systému a jeho jednotlivých konstrukčních a funkčních celků.\nVýzkumné práce zahrnují zejména studium mechanických a aerodynamických vlastností rotorových soustav, jejich vzájemných vazeb, přenosu výkonu, řízení a dynamického namáhání jednotlivých konstrukčních prvků.\nSoučástí vývoje je hledání vhodného konstrukčního uspořádání a experimentální ověřování technických předpokladů, které jsou rozhodující pro praktickou realizaci navržené koncepce."
+          ],
+          [
+            "Experimentální ověřování jednotlivých konstrukčních celků",
+            "V počátečních etapách vývoje jsme se zaměřili na konstrukci a testování jednotlivých částí rotorového systému, zejména rotorové hlavy a souvisejících mechanismů.\nNa základě výsledků dílčích experimentálních zkoušek jsme postupně upravovali konstrukční řešení a ověřovali funkční vazby mezi jednotlivými mechanismy.\nZískané poznatky jsme následně využili při návrhu a realizaci komplexnějšího experimentálního zařízení umožňujícího ověření funkčnosti navrženého principu jako celku."
+          ],
+          [
+            "Vývoj a realizace technologického demonstrátoru",
+            "V roce 2025 jsme dokončili vývoj a realizaci funkčního neletového technologického demonstrátoru, na kterém jsme experimentálně ověřili základní funkčnost navrženého konstrukčního principu.\nDemonstrátor umožnil ověřit vzájemnou funkční součinnost jednotlivých konstrukčních celků a získat praktické poznatky potřebné pro další etapy vývoje.\nVýzkumné práce, konstrukční vývoj, výrobu a experimentální ověření tohoto demonstrátoru jsme financovali z vlastních prostředků."
+          ],
+          [
+            "Poznatky z experimentálního ověřování",
+            "Při pozemních zkouškách jsme ověřili, jak jednotlivé mechanismy rotorového systému pracují společně. Zkoušky samostatných dílů jsme proto doplnili zkouškami sestavy, které umožnily posoudit vzájemné mechanické vazby.\nTyto poznatky jsme využili při návrhu navazujících experimentálních zařízení a při stanovení požadavků na další mechanické a funkční zkoušky."
+          ],
+          [
+            "Ochrana výsledků výzkumu a vývoje",
+            "V souvislosti s dosaženými výsledky výzkumu byla v roce 2025 podána patentová přihláška. Patentové řízení v současné době probíhá.\nDalší výsledky výzkumu a vývoje jsou průběžně posuzovány z hlediska možností jejich průmyslověprávní ochrany."
+          ],
+          [
+            "Strategická spolupráce a další rozvoj technologie",
+            "Výsledky vlastního výzkumu a experimentálního ověření navržené koncepce rotorového systému se staly základem pro navázání spolupráce se strategickým partnerem.\nPředání získaných poznatků a praktická demonstrace funkčnosti vyvíjené technologie vedly k uzavření smlouvy o spolupráci a zajištění financování další etapy výzkumu a vývoje, jejímž cílem je realizace letových technologických demonstrátorů."
+          ],
+          [
+            "Navazující výzkum a experimentální vývoj",
+            "V roce 2026 jsme pokračovali ve výzkumu a experimentálním ověřování jednotlivých konstrukčních a funkčních celků rotorového systému.\nVývojové práce zahrnují zejména\n- výzkum mechanických a aerodynamických vlastností rotorového systému,\n- experimentální ověřování pevnosti a mechanické odolnosti konstrukčních prvků,\n- vývoj a ověřování pohonných a převodových mechanismů,\n- vývoj systémů řízení a měření provozních parametrů,\n- konstrukční přípravu a realizaci dalších experimentálních zařízení a letových demonstrátorů.\nVýsledky jednotlivých experimentálních zkoušek průběžně vyhodnocujeme a využíváme při optimalizaci konstrukčního řešení a přípravě dalších vývojových etap."
+          ]
+        ],
+        "result": "Výsledkem dosavadního výzkumu je experimentální ověření základního konstrukčního principu rotorového systému a získání poznatků umožňujících jeho další rozvoj směrem k praktickému využití v oblasti letadel s kolmým vzletem a přistáním.",
+        "links": [],
+        "funding": "",
+        "short": "Vývoj rotorového systému",
+        "summary": "Od dílčích zkoušek rotorové hlavy přes funkční pozemní demonstrátor k vývoji letových demonstrátorů.",
+        "after": "Dosažené výsledky vytvořily základ pro navazující spolupráci se strategickým partnerem, financování dalšího výzkumu a přechod od pozemního technologického demonstrátoru k vývoji letových demonstrátorů.",
+        "period": "2021–2026",
+        "pdf": "SOLBIEN_VTOL_CS.pdf"
+      }
+    ],
+    "outcome": "Hlavní přínos výzkumu",
+    "support": "Podpora výzkumu a vývoje",
+    "patent": "Patentová ochrana",
+    "sharing": "Sdílení výsledků výzkumu a vývoje",
+    "shareCopy": "V SOLBIENu zpřístupňujeme poznatky z vlastního výzkumu a experimentálního vývoje. V odborných příspěvcích popisujeme postup zkoušek, získané výsledky a jejich využití v praxi. Při výběru informací k publikaci chráníme duševní vlastnictví a respektujeme práva třetích osob.",
+    "publicCopy": "Články jsou určeny odborné i široké veřejnosti. Ke každému příspěvku je k dispozici česká a anglická verze ve formátu PDF.",
+    "download": "Stáhnout článek v PDF",
+    "workplace": "SOLBIEN a.s. · Ostrava, Česká republika",
+    "period": "Období výzkumu a vývoje",
+    "reg": "Registrační číslo projektu",
+    "voucher": "Inovační voucher",
+    "logos": "Evropská unie, Ministerstvo životního prostředí a Moravskoslezský kraj",
+    "projectId": "CZ.10.03.01/00/23_016/0000181",
+    "voucherId": "1/0071"
+  },
+  "EN": {
+    "title": "Research and development",
+    "intro": "At SOLBIEN, we develop biomass processing equipment and rotor systems for aircraft. These articles explain what we learned from prototype tests and how the findings shaped our designs.",
+    "tag": "Research findings and prototype tests",
+    "back": "All articles",
+    "more": "Read article",
+    "ask": "Research enquiries",
+    "contact": "We welcome technical discussions and collaboration with research organisations, universities and industry partners.",
+    "articles": [
+      {
+        "slug": "bios",
+        "name": "BIOS",
+        "area": "Aerobic fermentation",
+        "title": "Developing and testing gravity-driven biomass flow in aerobic fermentation",
+        "lead": "One of our main research questions when developing BIOS was whether gravity could move biomass through the fermenter in a controlled way. We studied how the physical properties of the feedstock interact with the design of the equipment and the conditions required for aerobic fermentation.",
+        "sections": [
+          [
+            "Investigating feedstock properties",
+            "Biodegradable materials vary considerably in their physical and mechanical properties. These differences affect how easily they can be processed and how they behave inside the fermenter.\nDuring the development of BIOS, we tested how moisture content, structure, particle size, bulk density and cohesion affect the ability of biomass to move under its own weight.\nOur aim was to identify the conditions that allow biomass to move reliably while maintaining a suitable environment for aerobic fermentation."
+          ],
+          [
+            "Testing gravity-driven flow",
+            "We used a prototype to test how the material behaved during loading, fermentation and gradual discharge.\nWe found that the physical properties of the biomass and the geometry of the internal components together had a significant effect on gravity-driven flow.\nFor example, material with excessive moisture tended to stick to the supporting structure, making it harder for the remaining biomass to move down under its own weight.\nWe used these findings to refine the prototype and establish requirements for feedstock preparation."
+          ],
+          [
+            "Applying the findings to the design",
+            "Our experiments confirmed that gravity can move biomass through an aerobic fermenter.\nThis approach can reduce the need for mechanical handling equipment inside the fermenter. It has the potential to reduce energy consumption, simplify the design and lower maintenance requirements.\nThe supporting structure for controlled gravity-driven movement of material is covered by European patent EP 4240677 B1, granted in November 2024."
+          ],
+          [
+            "Developing the BIOS capacity range",
+            "Building on the experimental results, we developed designs for several fermenter capacities between 2023 and 2025.\nThe range included a transportable 15 m³ unit and 30, 60 and 80 m³ units designed for construction on site.\nWe retained the same operating principle and adapted the fermenter layout, biomass loading and discharge systems and associated drives to each capacity."
+          ]
+        ],
+        "result": "Our experiments showed how feedstock properties and fermenter design interact to influence gravity-driven flow. These findings guided further development of BIOS for different operating conditions and capacity requirements.",
+        "links": [
+          [
+            "European patent EP 4240677 B1",
+            "https://patents.google.com/patent/EP4240677B1/en"
+          ]
+        ],
+        "funding": "",
+        "short": "Gravity-driven biomass flow",
+        "summary": "How feedstock properties and fermenter design affect the movement of biomass after part of the load is discharged.",
+        "after": "",
+        "period": "2020–2025",
+        "pdf": "SOLBIEN_BIOS_EN.pdf"
+      },
+      {
+        "slug": "biocon",
+        "name": "BIOCON",
+        "area": "Off-grid operation",
+        "title": "Developing the BIOCON containerised fermenter and its off-grid power and control system",
+        "lead": "We developed BIOCON as a mobile unit for the sanitisation and aerobic fermentation of biodegradable waste at the point of generation. We then investigated and tested how the fermenter could operate independently of the electricity grid using renewable energy.",
+        "sections": [
+          [
+            "Developing and testing the containerised fermenter",
+            "In 2022, we began developing and testing the first BIOCON prototype. We financed this stage entirely from our own resources.\nA key research question was how to aerate the biomass while accounting for its physical properties, its variable structure and the needs of the microorganisms involved in aerobic fermentation.\nWe studied airflow distribution inside the fermenter, the arrangement of internal components and ways to regulate the air supply as fermentation progresses."
+          ],
+          [
+            "Developing the patented biomass aeration system",
+            "We developed a design that uses supports to create space for air distribution beneath the biomass.\nThe material forms natural arches between suitably positioned supports. The spaces beneath these arches allow air to travel along the floor of the fermenter and then pass through the biomass.\nWe applied these findings to the fermenter design and to further development of the aeration system.\nA patent application was filed in 2023. Czech patent CZ 310200 B6 for biomass aeration equipment was granted in October 2024."
+          ],
+          [
+            "Field testing with RESPONO",
+            "In 2023, RESPONO, a.s. leased the first BIOCON prototype and put it into service.\nWe reviewed operating experience with RESPONO staff during technical consultations. Their feedback guided further improvements to the design and the process.\nWe also shared findings from development and testing, particularly those related to operating the fermenter and processing biodegradable materials.\nOne important opportunity that emerged was the use of the fermenter at sites without a grid connection."
+          ],
+          [
+            "Developing an independent power supply",
+            "This experience prompted a second development stage focused on a containerised fermenter capable of operating off grid.\nThe main challenge was to match the variable supply of renewable energy to the needs of a biological process that requires suitable conditions even when electricity generation is low.\nWork on the second prototype focused on\n- generating electricity from photovoltaic panels and a wind turbine,\n- storing electricity in batteries,\n- managing energy flows and the consumption of individual components,\n- adjusting aeration to fermentation conditions and available energy,\n- monitoring and controlling the fermenter remotely."
+          ],
+          [
+            "Testing off-grid operation",
+            "We tested the power and control system on the second BIOCON prototype and confirmed that the fermenter could operate without a grid connection.\nWe also integrated a wind turbine into the design and tested its operation as a supplementary source of electricity.\nThe results confirmed the importance of local climate when selecting renewable energy sources. The required power output, the size of the turbine and the wind available at the site were key factors in assessing the suitability of wind power.\nFor the current operating configuration, we selected photovoltaic panels with battery storage and a power management system that adjusts consumption to the needs of the fermentation process."
+          ],
+          [
+            "Energy management and remote operation",
+            "A major part of the work involved balancing electricity generation and storage against the energy requirements of fermentation.\nWe investigated how to manage stored energy to maintain the conditions needed for fermentation during periods of low sunlight.\nWe also tested remote monitoring and control from a computer and a mobile phone.\nThe findings allow us to adapt the power system to local operating and climate conditions with the aim of achieving year-round off-grid operation."
+          ]
+        ],
+        "result": "The two development stages produced a system for decentralised treatment of biodegradable waste that combines patented biomass aeration with an experimentally tested off-grid power system.",
+        "links": [
+          [
+            "Czech patent CZ 310200 B6 – Biomass aeration equipment",
+            "https://patents.google.com/patent/CZ310200B6/en"
+          ],
+          [
+            "Just Transition Programme · project description and results in Czech",
+            "https://opst.cz/projekt-galerie/inovace-kontejneroveho-fermentoru-bikon-vyvoj-ostrovniho-a-ridiciho-systemu/"
+          ]
+        ],
+        "funding": "The European Union supported the development of the BIOCON off-grid power supply and control system through the Just Transition Programme as part of the Vouchers for Entrepreneurs in the Moravian-Silesian Region project.",
+        "short": "An off-grid fermenter",
+        "summary": "How operating experience at RESPONO led to trials of an independent power supply and control system.",
+        "after": "Combining aerobic fermentation, renewable energy, battery storage and remote control expands the range of sites where waste can be treated locally, particularly in areas with limited access to the electricity grid.",
+        "period": "2022–2025",
+        "pdf": "SOLBIEN_BIOCON_EN.pdf"
+      },
+      {
+        "slug": "vtol",
+        "name": "VTOL",
+        "area": "Aviation technology",
+        "title": "Research and experimental development of a rotor system for vertical take-off and landing aircraft",
+        "lead": "We are investigating a new rotor system concept for vertical take-off and landing (VTOL) aircraft. Our aim is to expand the range of applications for rotorcraft and develop designs that operate efficiently in different flight regimes.",
+        "sections": [
+          [
+            "Rotor system research and development",
+            "Since 2021, we have conducted our own research and experimental development on the rotor system and its individual assemblies.\nWe study the mechanical and aerodynamic properties of rotor systems, the interactions between components, power transmission, control and dynamic loads on individual parts.\nWe explore different layouts and test the technical assumptions that determine whether the concept can be put into practice."
+          ],
+          [
+            "Testing individual assemblies",
+            "In the early stages, we focused on designing and testing individual parts of the rotor system, particularly the rotor head and associated mechanisms.\nWe used the results of component tests to refine the design and verify how the mechanisms worked together.\nThese findings informed the design and construction of a more comprehensive test rig that allowed us to evaluate the operating principle of the system as a whole."
+          ],
+          [
+            "Building a technology demonstrator",
+            "In 2025, we completed a working ground-based technology demonstrator and used it to verify the basic functionality of the proposed design.\nThe demonstrator allowed us to test how the assemblies worked together and provided practical findings for subsequent stages of development.\nWe financed the research, engineering, manufacture and experimental testing of this demonstrator entirely from our own resources."
+          ],
+          [
+            "Findings from ground tests",
+            "Ground tests showed how the individual mechanisms of the rotor system worked together. We supplemented component tests with tests of the assembly to assess the mechanical interactions between its parts.\nWe used these findings to design further test equipment and define requirements for subsequent mechanical and functional tests."
+          ],
+          [
+            "Protecting research and development results",
+            "A patent application relating to the research results was filed in 2025. The application is pending.\nFurther research and development results are regularly assessed to determine whether they qualify for industrial property protection."
+          ],
+          [
+            "Strategic partnership and further technology development",
+            "Our in-house research and experimental validation of the proposed rotor system concept laid the groundwork for a strategic partnership.\nBy sharing our findings and demonstrating the technology in operation, we secured a cooperation agreement and funding for the next phase of research and development. The aim of this phase is to build flight demonstrators."
+          ],
+          [
+            "Further research and experimental development",
+            "In 2026, we continued to investigate and test individual rotor system assemblies.\nThe main areas of work include\n- studying the mechanical and aerodynamic properties of the rotor system,\n- testing the strength and mechanical durability of structural components,\n- developing and testing drive and transmission mechanisms,\n- developing systems for control and measurement of operating parameters,\n- designing and building additional test equipment and flight demonstrators.\nWe continually review the test results and use them to refine the design and plan subsequent stages of development."
+          ]
+        ],
+        "result": "Our experiments verified the basic operating principle of the rotor system and provided the knowledge needed to develop it further for use in vertical take-off and landing aircraft.",
+        "links": [],
+        "funding": "",
+        "short": "Rotor system development",
+        "summary": "From rotor head tests and a working ground demonstrator to the development of flight demonstrators.",
+        "after": "The findings laid the groundwork for cooperation with a strategic partner, funding for further research and the transition from a ground-based demonstrator to the development of flight demonstrators.",
+        "period": "2021–2026",
+        "pdf": "SOLBIEN_VTOL_EN.pdf"
+      }
+    ],
+    "outcome": "Key research findings",
+    "support": "Research and development funding",
+    "patent": "Patent protection",
+    "sharing": "Sharing research and development findings",
+    "shareCopy": "At SOLBIEN, we share findings from our own research and experimental development. Our technical articles describe the tests, their results and how we apply them in practice. When selecting material for publication, we protect intellectual property and respect the rights of third parties.",
+    "publicCopy": "The articles are intended for specialists and the general public. Each article is available as a PDF in Czech and English.",
+    "download": "Download article as PDF",
+    "workplace": "SOLBIEN a.s. · Ostrava, Czech Republic",
+    "period": "Research and development period",
+    "reg": "Project registration number",
+    "voucher": "Innovation voucher",
+    "logos": "European Union, Czech Ministry of the Environment and Moravian-Silesian Region",
+    "projectId": "CZ.10.03.01/00/23_016/0000181",
+    "voucherId": "1/0071"
+  }
+}

@@ -3,7 +3,7 @@
 import { useLanguage } from "@/contexts/language-context"
 import { Button } from "@/components/ui/button"
 
-export default function LanguageSwitcher() {
+export default function LanguageSwitcher({ onSelect }: { onSelect?: () => void } = {}) {
   const { language, setLanguage } = useLanguage()
 
   return (
@@ -11,16 +11,24 @@ export default function LanguageSwitcher() {
       <Button
         variant={language === "EN" ? "default" : "outline"}
         size="sm"
-        onClick={() => setLanguage("EN")}
-        className="px-2 py-1 h-auto text-xs"
+        aria-pressed={language === "EN"}
+        onClick={() => {
+          setLanguage("EN")
+          onSelect?.()
+        }}
+        className="min-w-[44px] min-h-[44px] px-2 py-1 text-sm"
       >
         EN
       </Button>
       <Button
         variant={language === "CS" ? "default" : "outline"}
         size="sm"
-        onClick={() => setLanguage("CS")}
-        className="px-2 py-1 h-auto text-xs"
+        aria-pressed={language === "CS"}
+        onClick={() => {
+          setLanguage("CS")
+          onSelect?.()
+        }}
+        className="min-w-[44px] min-h-[44px] px-2 py-1 text-sm"
       >
         CS
       </Button>
