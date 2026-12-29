@@ -22,7 +22,10 @@ export default function Research({ slug }: { slug: string }) {
         <div className="rd-label">{item.name} · {item.area}</div>
         <h1>{item.title}</h1>
         <div className="rd-info">
-          <div>{t.workplace}<br/>{t.period} · {item.period}
+          <div>
+            <div><strong>{language === "CS" ? "Autor článku" : "Author"} · Jaroslav Král</strong></div>
+            <div>{language === "CS" ? "Zveřejněno" : "Published"} · <time dateTime="2026-12-29">{language === "CS" ? "29. 12. 2026" : "29 December 2026"}</time></div>
+            {t.workplace}<br/>{t.period} · {item.period}
           </div>
           <a download={item.pdf} href={"/research/articles/"+item.pdf}><Download size={18} aria-hidden="true"/>{t.download}</a>
         </div>
